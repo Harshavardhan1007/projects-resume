@@ -1,0 +1,54 @@
+# secrets
+.env
+*.pem
+*.key
+credentials.json
+profiles.yml
+
+# python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# data
+data/
+raw/
+downloads/
+*.csv
+*.parquet
+*.avro
+*.orc
+*.xlsx
+*.jsonl
+*.gz
+
+# spark / delta
+spark-warehouse/
+metastore_db/
+derby.log
+checkpoints/
+_delta_log/
+
+# dbt
+target/
+dbt_packages/
+logs/
+
+# airflow
+airflow.db
+airflow-webserver.pid
+standalone_admin_password.txt
+
+# docker / infra
+minio-data/
+pgdata/
+redpanda-data/
+
+# os / editor
+.DS_Store
+.idea/
+.vscode/
